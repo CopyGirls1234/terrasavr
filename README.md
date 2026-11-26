@@ -1,3 +1,5 @@
+## Cloudflare页面地址：https://terrasavr.pages.dev/
+
 搜索关键代码：`window.document.location.href;`
 删除关键代码所在的函数
 
