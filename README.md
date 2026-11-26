@@ -1,5 +1,5 @@
 搜索关键代码：`window.document.location.href;`
-删除关键代买所在的函数
+删除关键代码所在的函数
 
 ```javascript
 &&function(a){a=window.document.location.href;var b=a.indexOf("://yal.cc");0>b&&(b=a.indexOf("://yellowafterlife.itch.io"));0>b&&(b=a.indexOf("://v6p9d9t4.ssl.hwcdn.net"));return 0<=b&&8>
@@ -9,7 +9,7 @@ b}(this)
 
 搜索关键代码：`window.document;`有两处
 
-删除关键代买所在的函数
+删除关键代码所在的函数
 
 ```javascript
 &&function(a){var b=!0;try{var c=window.document;c=c[function(a){a="";for(var b=0,c;8>b;)c=b++,c=y.cca("ajdhqlhm",c),a+=va(c&-16|(c&15)+10*b+1&15);return a}(a)];var d=
